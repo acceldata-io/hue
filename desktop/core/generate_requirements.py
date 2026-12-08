@@ -72,7 +72,7 @@ class RequirementsGenerator:
             "prompt-toolkit==3.0.48",
             "protobuf==5.29.6",
             "pyarrow==24.0.0",
-            "pyasn1==0.6.2",
+            "pyasn1==0.6.5",
             "pyformance==0.3.2",
             "pymysql==1.1.1",
             "python-dateutil==2.9.0",
