@@ -137,6 +137,17 @@ class RequirementsGenerator:
                 "urllib3==2.6.3",
                 "git+https://github.com/acceldata-io/python-sasl.git@ce924e9452681363b28157146621ee7a9918c81e",
             ],
+            "3.10": [
+                "cryptography==50.0.1",
+                "numpy==1.24.4",
+                "pandas==2.0.3",
+                "lxml==4.9.1",
+                "sasl==0.3.1",
+                "Markdown==3.7",
+                "PyJWT==2.15.0",
+                "urllib3==2.8.0",
+                "git+https://github.com/acceldata-io/python-sasl.git@ce924e9452681363b28157146621ee7a9918c81e",
+            ],
             "3.9": [
                 "pyopenssl==22.1.0",
                 "numpy==1.24.4",
@@ -157,7 +168,7 @@ class RequirementsGenerator:
                 "pure-sasl==0.6.2",
                 "Markdown==3.10.3",
                 "PyJWT==2.15.0",
-                "urllib3==2.7.0",
+                "urllib3==2.8.0",
             ],
             "3.12": [
                 "cryptography==50.0.1",
@@ -166,7 +177,7 @@ class RequirementsGenerator:
                 "lxml==5.3.0",
                 "Markdown==3.7",
                 "PyJWT==2.15.0",
-                "urllib3==2.6.3",
+                "urllib3==2.8.0",
                 "git+https://github.com/acceldata-io/python-sasl.git@ce924e9452681363b28157146621ee7a9918c81e",
             ],
             "3.13": [
@@ -176,7 +187,7 @@ class RequirementsGenerator:
                 "lxml==6.1.1",
                 "Markdown==3.7",
                 "PyJWT==2.15.0",
-                "urllib3==2.6.3",
+                "urllib3==2.8.0",
                 "git+https://github.com/acceldata-io/python-sasl.git@ce924e9452681363b28157146621ee7a9918c81e",
             ],
             "3.14": [
@@ -188,7 +199,7 @@ class RequirementsGenerator:
                 "pure-sasl==0.6.2",
                 "Markdown==3.10.3",
                 "PyJWT==2.15.0",
-                "urllib3==2.7.0",
+                "urllib3==2.8.0",
             ],
         }
         self.aarch64_requirements = {
@@ -202,6 +213,16 @@ class RequirementsGenerator:
                 "urllib3==2.6.3",
                 "git+https://github.com/acceldata-io/python-sasl.git@ce924e9452681363b28157146621ee7a9918c81e",
             ],
+            "3.10": [
+                "cryptography==50.0.1",
+                "numpy==1.24.4",
+                "pandas==2.0.3",
+                "lxml==4.9.1",
+                "Markdown==3.7",
+                "PyJWT==2.15.0",
+                "urllib3==2.8.0",
+                "git+https://github.com/acceldata-io/python-sasl.git@ce924e9452681363b28157146621ee7a9918c81e",
+            ],
             "3.9": [
                 "pyopenssl==22.1.0",
                 "numpy==1.24.4",
@@ -222,7 +243,7 @@ class RequirementsGenerator:
                 "pure-sasl==0.6.2",
                 "Markdown==3.10.3",
                 "PyJWT==2.15.0",
-                "urllib3==2.7.0",
+                "urllib3==2.8.0",
             ],
             "3.12": [
                 "cryptography==50.0.1",
@@ -231,7 +252,7 @@ class RequirementsGenerator:
                 "lxml==5.3.0",
                 "Markdown==3.7",
                 "PyJWT==2.15.0",
-                "urllib3==2.6.3",
+                "urllib3==2.8.0",
                 "git+https://github.com/acceldata-io/python-sasl.git@ce924e9452681363b28157146621ee7a9918c81e",
             ],
             "3.13": [
@@ -241,7 +262,7 @@ class RequirementsGenerator:
                 "lxml==6.1.1",
                 "Markdown==3.7",
                 "PyJWT==2.15.0",
-                "urllib3==2.6.3",
+                "urllib3==2.8.0",
                 "git+https://github.com/acceldata-io/python-sasl.git@ce924e9452681363b28157146621ee7a9918c81e",
             ],
             "3.14": [
@@ -253,7 +274,7 @@ class RequirementsGenerator:
                 "pure-sasl==0.6.2",
                 "Markdown==3.10.3",
                 "PyJWT==2.15.0",
-                "urllib3==2.7.0",
+                "urllib3==2.8.0",
             ],
         }
         self.arch_requirements_map = {
